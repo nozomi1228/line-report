@@ -1,0 +1,13 @@
+# LINEトーク履歴（プライベートなためGitに含めない）
+[LINE]*.txt
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+
+# その他
+.DS_Store
+Thumbs.db
